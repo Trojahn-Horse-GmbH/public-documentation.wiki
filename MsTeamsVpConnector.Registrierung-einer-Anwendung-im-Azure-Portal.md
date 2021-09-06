@@ -1,0 +1,5 @@
+Für die Lösung muss eine Anwendung im [Azure Portal](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps) registriert werden. Dazu bietet es sich an, [dieser Anleitung](https://docs.microsoft.com/en-us/graph/auth-register-app-v2) zu folgen. Zu beachten sind insbesondere die folgenden Punkte:
+* Unterstütze Kontentypen/_Supported account types_: Die Anwendung muss für den Zugriff aus einem einzelnen Mandanten eingerichtet sein
+* Umleitungs-URI: Hier muss die URI eingetragen werden, unter welcher [der Authenticator](https://github.com/Trojahn-Horse-GmbH/public-documentation/wiki/MsTeamsVpConnector.Authenticator) zu erreichen ist. Typischerweise also `[server]:[port]/success`.
+* Implizite Genehmigung/Hybridflows: Hier nur "Zugriffstoken" auswählen
+* Clientanmeldeinformationen: Hier muss ein geheimer Clientschlüssel erstellt werden.
