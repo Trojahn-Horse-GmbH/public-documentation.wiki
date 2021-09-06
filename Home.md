@@ -1,1 +1,2 @@
-Welcome to the public-documentation wiki!
+# [MsTeamsVpConnector](https://github.com/Trojahn-Horse-GmbH/public-documentation/wiki/MsTeamsVpConnector)
+Eine Lösung zur Synchronisation von Aufgaben aus Microsoft Planner/Teams in eine Visual Planning Planung
