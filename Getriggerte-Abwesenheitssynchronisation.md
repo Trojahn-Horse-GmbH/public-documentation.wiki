@@ -1,6 +1,9 @@
 # Abwesenheitsynchronisation.Trigger
 ## Übersicht
 Dieses Projekt implementiert das [ICsvHandler-Interface](https://github.com/Trojahn-Horse-GmbH/Trigger_VP/blob/main/Trigger_VP.CsvHandler/ICsvHandler.cs) aus dem ["Trigger_VP"](https://github.com/Trojahn-Horse-GmbH/Trigger_VP)-Projekt. Durch eine entsprechende Konfiguration von Vorgangsexporten können so (anonymisierte) Kopien von Abwesenheiten angelegt werden, ohne das eine periodische Abfrage von Änderungen nötig ist.
+## Resultat
+Im Ergebnis sieht das ganze so aus, das eine Mitarbeiter, der z.B. Urlaub hat für den Zeitraum desselben einen anonymen Abwesenheitsvorgang hat und eine eventuelle verkürzte Kopie desselben auf allen Dispositionsvorgängen, die diesen Urlaub schneiden:
+![Screenshot aus der Planung](https://raw.githubusercontent.com/Trojahn-Horse-GmbH/public-documentation/main/images/Getriggerte%20Abwesenheitssynchronisation/Ansicht.png)
 ## Einrichtung der Planung
 In der Planung müssen bestimmte Elemente vorhanden sein, damit die Zusammenarbeit mit dem Handler funktioniert. Eine Beispiel-VPS ist [hier](https://github.com/Trojahn-Horse-GmbH/Strabag_Zueblin/raw/main/TestApp/Abwesenheitsynchronisation.Trigger/docs/Visual%20Planning/2C-EV-CC.vps) zu finden.
 ### Ressourcen
